@@ -63,12 +63,7 @@ I build high-performance software, modern web and mobile applications, and scala
 ## 🟠 GitHub Contributions
 
 <p align="center">
-  <a href="https://github.com/fiftee15n">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=fiftee15n&show_icons=true&hide_border=true&title_color=F97316&icon_color=F97316&text_color=9CA3AF&bg_color=00000000" alt="Jahangir's GitHub stats" />
-  </a>
-  <a href="https://github.com/fiftee15n">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fiftee15n&layout=compact&hide_border=true&title_color=F97316&text_color=9CA3AF&bg_color=00000000" alt="Most used programming languages" />
-  </a>
+  <img width="60%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fiftee15n&theme=github_dark" alt="Jahangir's GitHub stats" />
 </p>
 
 <p align="center">
