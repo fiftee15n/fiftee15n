@@ -1,17 +1,57 @@
 <h1 align="center">Hi 👋, I'm Jahangir Alam Tamal</h1>
-<h3 align="center">Pursuing My B.Sc. in  Computer Science & Engineering from Daffodil International University, Bangladesh</h3>
+<h3 align="center">Software Engineer & Product Lead at <a href="https://donoroapp.com/">Donoro</a> · Based in Bangladesh, working globally</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=fiftee15n&label=Profile%20views&color=0e75b6&style=flat" alt="fiftee15n" /> </p>
+<p align="center">
+  <a href="https://jahangiralamtamal.vercel.app"><img src="https://img.shields.io/badge/Portfolio-F97316?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://jahangiralamtamal.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-1F2937?style=for-the-badge" alt="Resume" /></a>
+  <a href="mailto:mail.jahangiralamtamal@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-- 🔭 I’m currently working on **Biomedical Engineering.**
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=fiftee15n&label=Profile%20views&color=F97316&style=flat" alt="Profile views" /> </p>
 
-- 🌱 I’m currently learning **Advanced Machine Learning**
+I build high-performance software, modern web and mobile applications, and scalable distributed systems.
 
-- 💬 Contact me for  **UI/UX Design & Solution**
+- 🩸 Building emergency blood donation and donor matching at **[Donoro](https://donoroapp.com/)**
+- 🍽️ Designed and built **[Hall Dining Management](https://gauhdm.vercel.app/)** for Gazipur Agricultural University
+- 🧠 Published co-author in medical AI (IDAA 2025)
+- 📫 Reach me at **mail.jahangiralamtamal@gmail.com**
 
-- 📫 How to reach me **mail.jahangiralamtamal@gmail.com**
+## 🚀 Projects
 
-<h3 align="left">Connect with me:</h3>
+| Project | What it is | Role | Status |
+| --- | --- | --- | --- |
+| **[Donoro](https://donoroapp.com/)** | Blood donation and emergency donor matching platform | Product Lead & Architecture | Live |
+| **[Hall Dining Management](https://gauhdm.vercel.app/)** | Digital mess and dining operations for university halls | Product Design & Full Stack | Live |
+| **Dayora** | Everyday life manager for tasks, money, habits, prayer times, reminders and notes | Design, Mobile & Backend | Android |
+| **Evalua** | Scalable edtech platform for students in Bangladesh | Full Stack & Architecture | Under development |
+| **[Thaura AI QA Assessment](https://github.com/fiftee15n/Qtec-SQA-Assesment)** | End-to-end QA evaluation of an AI platform, for Qtec Solutions | SQA Engineer | Assessment |
+
+**More:** [Chithi](https://chithi-likhun-seven.vercel.app/) (anonymous Bangla letters) · [Petsrology](https://github.com/fiftee15n/Petsrology_webapp) (pet care and adoption) · [Bazar-Saadai](https://github.com/fiftee15n/bazar_sadaai) (online grocery marketplace)
+
+## 💼 Experience
+
+- **Software Engineer & Product Lead**, [Donoro](https://donoroapp.com/) · Sep 2025 to present
+- **Field Researcher**, MedVisAI Research Center · Apr 2025 to Oct 2025
+- **Creative Director**, Trendoo · May 2025 to Sep 2025
+
+## 📄 Research & Case Study
+
+- **[Self-Distilled Vision Transformer (SD-ViT) to Classify Brain Tumors using MRI images](https://doi.org/10.2991/978-94-6239-664-7_8)**, IDAA 2025, Atlantis Press (Springer Nature)
+- **[Donoro: Real-time In-App Messaging System](https://www.behance.net/gallery/258058827/Donoro-Real-time-In-App-messaging-System)**, design, development and testing case study on Behance
+
+## 🛠️ Tech Stack
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | TypeScript, JavaScript, Python, HTML, CSS |
+| **Mobile & Web** | React Native, Expo, React, Next.js, Tailwind CSS, TanStack Query, shadcn/ui, Radix UI, Motion, Recharts |
+| **Backend & Data** | PostgreSQL, Drizzle ORM, REST APIs |
+| **AI & Research** | TensorFlow, NumPy, Pandas |
+| **Tools & DevOps** | Git, GitHub, Docker, Vercel, VS Code, Cursor, Google Play Console |
+| **Design** | Figma, Photoshop |
+
+## 🤝 Connect with me
+
 <p align="left">
 <a href="https://linkedin.com/in/jahangir-alam-tamal-8815a8268" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jahangir-alam-tamal-8815a8268" height="30" width="40" /></a>
 <a href="https://kaggle.com/tamaal15" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="tamaal15" height="30" width="40" /></a>
@@ -19,9 +59,6 @@
 <a href="https://instagram.com/fiftee15_n" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="fiftee15_n" height="30" width="40" /></a>
 <a href="https://discord.gg/9374" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="9374" height="30" width="40" /></a>
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
 
 ## 🟠 GitHub Contributions
 
