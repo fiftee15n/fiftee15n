@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Jahangir Alam Tamal</h1>
+<h1 align="center">Hi, I'm Jahangir Alam Tamal</h1>
 <h3 align="center">Software Engineer & Product Lead at <a href="https://donoroapp.com/">Donoro</a> · Based in Bangladesh, working globally</h3>
 
 <p align="center">
@@ -11,12 +11,12 @@
 
 I build high-performance software, modern web and mobile applications, and scalable distributed systems.
 
-- 🩸 Building emergency blood donation and donor matching at **[Donoro](https://donoroapp.com/)**
-- 🍽️ Designed and built **[Hall Dining Management](https://gauhdm.vercel.app/)** for Gazipur Agricultural University
-- 🧠 Published co-author in medical AI (IDAA 2025)
-- 📫 Reach me at **mail.jahangiralamtamal@gmail.com**
+- Building emergency blood donation and donor matching at **[Donoro](https://donoroapp.com/)**
+- Designed and built **[Hall Dining Management](https://gauhdm.vercel.app/)** for Gazipur Agricultural University
+- Published co-author in medical AI (IDAA 2025)
+- Reach me at **mail.jahangiralamtamal@gmail.com**
 
-## 🚀 Projects
+## Projects
 
 | Project | What it is | Role | Status |
 | --- | --- | --- | --- |
@@ -28,18 +28,18 @@ I build high-performance software, modern web and mobile applications, and scala
 
 **More:** [Chithi](https://chithi-likhun-seven.vercel.app/) (anonymous Bangla letters) · [Petsrology](https://github.com/fiftee15n/Petsrology_webapp) (pet care and adoption) · [Bazar-Saadai](https://github.com/fiftee15n/bazar_sadaai) (online grocery marketplace)
 
-## 💼 Experience
+## Experience
 
 - **Software Engineer & Product Lead**, [Donoro](https://donoroapp.com/) · Sep 2025 to present
 - **Field Researcher**, MedVisAI Research Center · Apr 2025 to Oct 2025
 - **Creative Director**, Trendoo · May 2025 to Sep 2025
 
-## 📄 Research & Case Study
+## Research & Case Study
 
 - **[Self-Distilled Vision Transformer (SD-ViT) to Classify Brain Tumors using MRI images](https://doi.org/10.2991/978-94-6239-664-7_8)**, IDAA 2025, Atlantis Press (Springer Nature)
 - **[Donoro: Real-time In-App Messaging System](https://www.behance.net/gallery/258058827/Donoro-Real-time-In-App-messaging-System)**, design, development and testing case study on Behance
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Area | Tools |
 | --- | --- |
@@ -50,7 +50,7 @@ I build high-performance software, modern web and mobile applications, and scala
 | **Tools & DevOps** | Git, GitHub, Docker, Vercel, VS Code, Cursor, Google Play Console |
 | **Design** | Figma, Photoshop |
 
-## 🤝 Connect with me
+## Connect with me
 
 <p align="left">
 <a href="https://linkedin.com/in/jahangir-alam-tamal-8815a8268" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jahangir-alam-tamal-8815a8268" height="30" width="40" /></a>
@@ -60,7 +60,7 @@ I build high-performance software, modern web and mobile applications, and scala
 <a href="https://discord.gg/9374" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="9374" height="30" width="40" /></a>
 </p>
 
-## 🟠 GitHub Contributions
+## GitHub Contributions
 
 <p align="center">
   <img width="75%" src="https://streak-stats.demolab.com/?user=fiftee15n&hide_border=true&background=00000000&ring=F97316&fire=F97316&currStreakLabel=F97316&currStreakNum=F97316&sideLabels=F97316&sideNums=F97316&dates=9CA3AF&stroke=F97316" alt="GitHub contribution streak" />
